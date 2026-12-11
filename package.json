@@ -1,0 +1,23 @@
+{
+  "name": "rp-scene-bot",
+  "version": "12.2.3",
+  "description": "A bot for tracking rp scene xp",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CSerfass/rp-scene-bot.git"
+  },
+  "author": "CSerfass",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CSerfass/rp-scene-bot/issues"
+  },
+  "homepage": "https://github.com/CSerfass/rp-scene-bot#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5"
+  }
+}
